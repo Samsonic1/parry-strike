@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "id": "58",
+      "file": "versions/58.html",
+      "sha256": "17c553c5f8681a4957089ee3e9a62bcae17b1fd00e5f62add34124bbd050fd46",
+      "notes": "idk",
+      "date": "2026-12-16"
+    },
+    {
       "id": "57",
       "file": "versions/57.html",
       "sha256": "cd429fa633af0eb34d3e8a6eb44abed9b6c741c233a689613d7caab83e5b1de9",
