@@ -1,0 +1,13 @@
+{
+  "versions": [
+    {
+      "id": "1.0",
+      "file": "",
+      "sha256": "56883e19abb28807c3663740062787c8265b4208100f567c1180bf5e960a4c9c",
+      "notes": "Better models and more",
+      "date": "2026-12-31",
+      "kind": "exe",
+      "url": "https://github.com/Samsonic1/parry-strike/releases/download/v1.0/parry-strike_1.0.exe"
+    }
+  ]
+}
